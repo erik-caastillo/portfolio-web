@@ -64,55 +64,50 @@
 
         
         <section id="templates" class="templates">
-            <nav>
-                
-            </nav>
+            <!-- >>> CHANGE START (Aug 11): moved the nav (arrows + label)
+                 to live INSIDE .template-display-feature instead of as a
+                 full-width row above it. In the PDF design this label sits
+                 left-aligned directly above the device graphic, not
+                 centered across the whole section. <<< -->
             <div class="templates-content">
 
+                <div class="template-display-feature">
 
-                <div class="template-display-feature">Feature Coming Soon</div>
+                    <nav class="templates-nav">
+                        <button class="template-arrow left-arrow" onclick="changeProject(-1)" aria-label="Previous project">&#10094;</button>
+                        <h2 id="project-title">Email Templates</h2>
+                        <button class="template-arrow right-arrow" onclick="changeProject(1)" aria-label="Next project">&#10095;</button>
+                    </nav>
 
-                <div class="template-text-feature">Feature Coming Soon</div>
+                    <div class="device-switcher">
+                        <button class="device-btn active" data-device="imac" onclick="changeDevice('imac')">iMac</button>
+                        <button class="device-btn" data-device="tablet" onclick="changeDevice('tablet')">Tablet</button>
+                        <button class="device-btn" data-device="phone" onclick="changeDevice('phone')">Phone</button>
+                    </div>
 
+                    <div class="device-frame device-frame--imac" id="device-frame">
+                        <div class="device-screen">
+                            <img id="project-image" src="" alt="">
+                            <div class="screen-placeholder" id="screen-placeholder"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="template-text-feature">
+                    <ul class="project-features" id="project-features"></ul>
+                </div>
 
             </div>
+            <!-- >>> CHANGE END (Aug 11) <<< -->
             <footer class="templates-footer">
                 <h3>
-                    See code <a href="https://github.com/ec-mtsac87?tab=repositories" target="_blank">Here</a>
+                    See code <a id="project-code-link" href="https://github.com/ec-mtsac87?tab=repositories" target="_blank">Here</a>
                 </h3>
+
             </footer>
 
         </section>
-
-
-
-        <!-- <section id="templates" class="templates">
-    <nav class="templates-nav">
-        <button class="template-arrow left-arrow" onclick="prevProject()">&#10094;</button>
-        <button class="template-arrow right-arrow" onclick="nextProject()">&#10095;</button>
-    </nav>
-
-    <div class="templates-content">
-
-        <div class="template-display-feature">
-            <h2 id="project-title">New Balance Email</h2>
-            <img id="project-image" src="Assets/newbalance-ad.png" alt="Preview of New Balance email project">
-        </div>
-
-        <div class="template-text-feature">
-            <p id="project-description">
-                HTML email built for cross-client compatibility.
-            </p>
-        </div>
-
-    </div>
-
-    <footer class="templates-footer">
-        <h3>
-            See code <a href="https://github.com/ec-mtsac87?tab=repositories" target="_blank">Here</a>
-        </h3>
-    </footer>
-</section> -->
 
 
 
